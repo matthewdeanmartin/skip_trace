@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skip Trace | Find PyPI package owners and maintainers</title>
+    <meta
+      name="description"
+      content="Trace Python package ownership using PyPI metadata and GitHub profiles. Review maintainer contact clues or export structured JSON for pypi-profile."
+    />
+    <link rel="canonical" href="https://matthewdeanmartin.github.io/skip_trace/" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="sitemap" type="application/xml" href="sitemap.xml" />
+    <meta property="og:title" content="Skip Trace | Find PyPI package owners and maintainers" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://matthewdeanmartin.github.io/skip_trace/" />
+    <meta
+      property="og:description"
+      content="Trace Python package ownership using PyPI metadata and GitHub profiles. Review maintainer contact clues or export structured JSON for pypi-profile."
+    />
+    <meta property="og:image" content="https://matthewdeanmartin.github.io/skip_trace/preview.png" />
+    <meta property="og:image:alt" content="Skip Trace | Find PyPI package owners and maintainers" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "skip_trace",
+        "url": "https://matthewdeanmartin.github.io/skip_trace/",
+        "description": "Trace Python package ownership using PyPI metadata and GitHub profiles. Review maintainer contact clues or export structured JSON for pypi-profile.",
+        "programmingLanguage": "Python",
+        "codeRepository": "https://github.com/matthewdeanmartin/skip_trace",
+        "sameAs": "https://pypi.org/project/skip-trace/",
+        "author": { "@type": "Person", "name": "Matthew Dean Martin" }
+      }
+    </script>
+    <link rel="stylesheet" href="homepage.css" />
+    <script>
+      const root = document.documentElement;
+      try {
+        for (const key of ["theme", "mode"])
+          root.dataset[key] = localStorage.getItem("skip_trace:" + key) || "";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <strong
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 40 40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M5 6h22v12M5 6v28h16 M10 13h11M10 20h5 M27 19a6 6 0 1 0 .1 0 M31 29l6 6" /></svg
+        >skip_trace</strong
+      >
+      <nav aria-label="Project">
+        <a href="https://github.com/matthewdeanmartin/skip_trace#usage">Guide</a
+        ><a href="https://github.com/matthewdeanmartin/skip_trace">GitHub</a>
+      </nav>
+      <div hidden id="display">
+        <label
+          >Theme
+          <select id="theme">
+            <option value="default">Newsprint</option>
+            <option value="alt">Indigo</option>
+          </select></label
+        >
+        <label
+          >Mode
+          <select id="mode">
+            <option value="auto">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select></label
+        >
+      </div>
+    </header>
+    <main id="main">
+      <section>
+        <small>Skip Trace &nbsp; / &nbsp; Python package research</small>
+        <h1>Who maintains <em>your dependencies?</em></h1>
+      </section>
+      <div class="spread">
+        <article>
+          <h2>Start with a package name</h2>
+          <p>
+            When a project has no issue link, look for the people and organizations behind it. Skip Trace
+            brings public PyPI and GitHub clues together in owner and maintainer tables.
+          </p>
+          <pre><code>skip-trace who-owns requests</code></pre>
+          <p>
+            Look for a project domain or a published contact address. A shared name alone can’t confirm
+            identity or current ownership.
+          </p>
+        </article>
+        <aside>
+          <small>Field notes / Setup</small>
+          <h2>Prepare a Python 3.14 environment</h2>
+          <pre><code>python -m pip install skip-trace
+python -m spacy download en_core_web_sm</code></pre>
+          <p>Set <code>GITHUB_TOKEN</code> in your environment for authenticated GitHub lookups.</p>
+        </aside>
+      </div>
+      <details>
+        <summary>Export a report for pypi-profile</summary>
+        <p>Save the exchange data and its JSON schema separately.</p>
+        <pre><code>skip-trace who-owns requests --for-pypi-profile > profile.json
+skip-trace schema pypi-profile > schema.json</code></pre>
+      </details>
+    </main>
+    <footer>
+      <a href="https://pypi.org/project/skip-trace/">PyPI</a
+      ><a href="https://github.com/matthewdeanmartin/skip_trace/tree/main/docs">Project notes</a
+      ><a href="https://github.com/matthewdeanmartin/skip_trace">GitHub</a
+      ><a href="sitemap.xml">Sitemap</a>
+    </footer>
+    <script>
+      for (const key of ["theme", "mode"]) {
+        const input = document.getElementById(key);
+        if (root.dataset[key]) input.value = root.dataset[key];
+        input.onchange = () => {
+          root.dataset[key] = input.value;
+          try {
+            localStorage.setItem("skip_trace:" + key, input.value);
+          } catch {}
+        };
+      }
+      document.getElementById("display").hidden = false;
+    </script>
+  </body>
+</html>
