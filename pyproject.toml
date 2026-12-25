@@ -121,7 +121,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/matthewdeanmartin/skip_trace"
+Documentation = "https://github.com/matthewdeanmartin/skip_trace#readme"
+Homepage = "https://matthewdeanmartin.github.io/skip_trace/"
 Issues = "https://github.com/matthewdeanmartin/skip_trace/issues"
 
 [build-system]
