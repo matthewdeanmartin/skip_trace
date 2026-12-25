@@ -29,7 +29,7 @@ communicate with them.
   - OR `python -c 'import spacy.cli; spacy.cli.download("en_core_web_sm")'`
 - (Not implemented yet) Openrouter/OpenAI key
 
-On Python 3.15 and later, spaCy is optional: install the `nlp` extra to get person and organization names from text.
+To get person and organization names from text, download the spaCy model once: `python -m spacy download en_core_web_sm`.
 
 ## Usage
 

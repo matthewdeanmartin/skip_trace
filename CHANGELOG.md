@@ -9,11 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `who-owns --for-pypi-profile` flag to emit a PyPI profile exchange JSON document
 - `schema pypi-profile` subcommand to print the JSON schema for the pypi-profile export format
 - PyPI profile export module with `build_exchange` helper
+- Python 3.15 support.
 
 ### Changed
 - Replace direct HTTPX clients with HTTPX2; HTTPS now uses the operating system trust store.
 - Refactor `run_who_owns` into a reusable `analyze_package` function
 - Requires Python 3.14 or newer; Python 3.13 is no longer supported.
+
+### Fixed
+- Installing with pip works again. The spaCy model was a required dependency, but it is not on PyPI. Download it once with `python -m spacy download en_core_web_sm` to get person and organization names from text.
 
 ## [0.1.1] - 2025-10-12
 ### Added

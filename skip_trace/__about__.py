@@ -1,4 +1,4 @@
-"""Metadata for skip_trace."""
+"""Metadata for skip-trace."""
 
 __all__ = [
     "__credits__",
@@ -36,11 +36,10 @@ __dependencies__ = [
     "sigstore>=1.0.0",
     "python-whois>=0.8.0",
     "whoisit>=1.2",
-    "spacy>=3.0.0; python_version < '3.15'",
+    "spacy>=3.0.0",
     "pip>=20",
     "email-validator>=2.0.0",
     "rich-argparse",
-    "en-core-web-sm; python_version < '3.15'",
     "PyYAML>=6.0",
 ]
 __keywords__ = [
