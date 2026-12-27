@@ -48,7 +48,12 @@ dependencies = [
     "PyYAML>=6.0"
 ]
 keywords = [
-  "PyPI maintainers", "package owners", "package provenance", "software supply chain", "PEP 541"
+    "pypi",
+    "package-ownership",
+    "dependency-analysis",
+    "supply-chain-security",
+    "provenance",
+    "pep-541",
 ]
 
 
