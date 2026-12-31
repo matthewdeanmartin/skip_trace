@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "tag": "v0.2.0",
+  "version": "0.2.0",
+  "base_sha": "7d89ae24bf3d7dcc9609d0a3160137231899a17e",
+  "component": "default",
+  "repository": "matthewdeanmartin/skip_trace",
+  "release_id": null,
+  "tag_sha": "",
+  "changelog": "CHANGELOG.md",
+  "version_files": [
+    "pyproject.toml",
+    "skip_trace/__about__.py",
+    "uv.lock"
+  ]
+}
