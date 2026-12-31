@@ -14,7 +14,7 @@ __all__ = [
 ]
 
 __title__ = "skip-trace"
-__version__ = "0.1.1"
+__version__ = "0.2.0"
 __description__ = "Ownership Attribution for Python Packages"
 __readme__ = "README.md"
 __license__ = "MIT"
